@@ -40,3 +40,19 @@ npm run test             # vitest，15 例全绿
 4. **数据驱动实证**（`tests/test_data_driven.py`）——把 `data/` 复制进临时目录、只改一处章包 JSON（`lock_ch03_fan_gate` 的 requires 换成不存在的 key），同一把锁对同一状态的裁决即从放行翻成锁死、missing 直接点名被改的 key——证明锁行为完全由数据驱动，测试与引擎未硬编码任何锁逻辑。
 
 功能规格（逐条验收标准点名真实测试）见 `docs/功能规格.md`。
+
+## 配套书籍及章节映射
+
+> 同一案例仓后续接入其他书籍时，在此节下新增书籍小节。
+
+### 书一《Harness 工程：Codex 智能游戏开发入门》
+
+- 书稿定位：xr-know-022，第 12、14、17 章正文代码块挂本仓 `source=` 锚点
+- 配套版本：`v3.0.0-20261121`（registry 冻结 tag，代码以此为准）
+
+| 章 | 章题 | 对应源文件 |
+| :--- | :--- | :--- |
+| 12 | 文字冒险 RPG | `backend/src/text_rpg/routes.py` + `backend/src/text_rpg/engine.py` + `backend/src/text_rpg/chapters.py` + `frontend/src/views/SetupView.tsx` + `frontend/src/views/JourneyView.tsx` + `frontend/src/views/EndingView.tsx` |
+| 14 | 带记忆的 NPC | `backend/src/text_rpg/routes.py` + `backend/src/text_rpg/contracts.py` + `backend/src/text_rpg/locks.py` + `backend/src/text_rpg/lock_anchors.py` + `backend/src/text_rpg/persistence.py` |
+| 17 | 综合项目 | `backend/src/text_rpg/routes.py` + `backend/src/text_rpg/engine.py` + `backend/src/text_rpg/chapters.py` + `frontend/src/views/EndingView.tsx` |
+
