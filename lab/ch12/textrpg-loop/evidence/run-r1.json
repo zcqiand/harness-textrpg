@@ -1,0 +1,76 @@
+{
+  "round": 1,
+  "duration_sec": 1183.5,
+  "codex_sec": 1145.9,
+  "build_sec": 0.8,
+  "judge_sec": 8.8,
+  "gates": {
+    "l1_types_ok": true,
+    "l2_backend_ok": true,
+    "l4_frontend_ok": true
+  },
+  "passed": true,
+  "category": "通过（③全绿）",
+  "suites": {
+    "backend_tests": 75,
+    "frontend_tests": 16
+  },
+  "total_checks": 75,
+  "exit_code": 0,
+  "ALL_PASS_sentinel": true,
+  "fail_labels": [],
+  "tests": {
+    "锚 pass 侧：满足 requires ⇒ locked=False": "passed",
+    "锚 deny 侧：locked=True 且 missing 首条同 type/key": "passed",
+    "denial 非空": "passed",
+    "「没有钥匙，门纹丝不动」进 messages": "passed",
+    "挂锁项 missing 四键全等": "passed",
+    "过锁后 unlocked_locks 报本次推开的门": "passed",
+    "未知场景与未知选项 ⇒ 400": "passed",
+    "终局后提交 ⇒ 400": "passed"
+  },
+  "dry_run": false,
+  "codex_skipped": false,
+  "infra_fail": false,
+  "workdir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\ch12quest\\impl-r1",
+  "workdir_kept": true,
+  "start": "2026-11-23T20:13:46",
+  "end": "2026-11-23T20:33:29",
+  "codex_exit": 0,
+  "codex_version": "codex-cli 0.171.0",
+  "build_ok": true,
+  "levels": {
+    "render_ok": true,
+    "structure_ok": true,
+    "behavior_ok": true
+  },
+  "judge_collection_error": null,
+  "py_per_file": {
+    "test_api": 13,
+    "test_chapters": 6,
+    "test_contracts": 5,
+    "test_data_driven": 1,
+    "test_engine": 9,
+    "test_lock_assertions": 25,
+    "test_registry_audit": 6,
+    "test_smoke": 1,
+    "test_world_content": 9
+  },
+  "vit_tests_total": 16,
+  "l1_exit": 0,
+  "l2_exit": 0,
+  "l4_exit": 0,
+  "expected_checks_backend": 75,
+  "expected_checks_frontend": 16,
+  "notes": {
+    "receipt_reconstructed": true,
+    "reason": "原轮回执组装段 runner 键缺失（judge dict 少 vit_pass_line）KeyError 崩溃，回执未落盘；codex exec/build/judge 三段已全部实跑完成，铁律单轮即定零重摇，故在本脚本于原轮工作目录上复用 runner 同构函数复测 build+judge 后按原键位重建回执。",
+    "codex_sec_source": "mtime 重建：codex-last-message.txt 2026-11-23T20:13:46 → 2026-11-23T20:32:52",
+    "duration_sec_source": "mtime 重建：codex 起 → 原轮 vitest-run.log mtime 2026-11-23T20:33:29",
+    "build_judge_sec_source": "复测实测（原轮工作目录，同一实现同一判定件，judge 确定性复跑；复测工件覆写 _work/runs/r1/，原轮 judge 五件已先归档 _work/runs/r1-original-judge/）",
+    "codex_exit_source": "重建值 0（原值随崩溃丢失）；凭据=stdout 尾部 tokens used 行（144,490）+ 最终消息 3014B 落盘 + 零超时标记；auth-marker 5 处命中均为 codex 沙箱探查 npm 缓存时 PowerShell UnauthorizedAccess 过程噪音，非认证失败，infra_fail=False。",
+    "runner_fix": "run_closedloop.py judge dict 已补 vit_pass_line 键（lab 工程文件，非冻结 tag 面）；后续轮次回执组装恢复原样。",
+    "f32_checks": "判定件 15/15、给定件 20/20 与 judge//given/ 字节级 cmp 全等（2026-11-23 实测，崩溃后、复测前取证）；总账哨兵 75/16 双对上（见 py_tests/vit_tests_passed）。",
+    "codex_sandbox_note": "codex 自报：junction node_modules 沙箱不可读，在轮内 _work/ 按既有 package-lock.json 安装过程依赖自验；正式 frontend/ 树经 cmp 实证未动。"
+  }
+}
