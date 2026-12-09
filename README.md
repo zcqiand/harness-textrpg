@@ -1,5 +1,7 @@
 # harness-textrpg — 西游记章回文字冒险
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 书三第 7 案例仓：西游记章回文字冒险 RPG（3 回：两界山前 / 三打白骨精 / 火焰山，突出点 = 剧情分支锁）。
 FastAPI 引擎 + React 四态前端（建局 / 探索 / 结局图 / 解锁高亮）+ 部署五件套（web+api 双容器，家族首例）。
 剧情数据驱动：3 章回 / 12 把锁 / 4 个结局全部出自 `data/chapters/*.json`，代码零硬编码剧情。
