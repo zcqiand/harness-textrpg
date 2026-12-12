@@ -1,6 +1,6 @@
 # harness-textrpg — 西遊記章回文字冒險
 
-[简体中文](README.md) | 繁體中文 | [English](README.en.md) | [日本語](README.ja.md)
+[English](README.md) | [简体中文](README.zh-CN.md) | 繁體中文 | [日本語](README.ja.md)
 
 書三第 7 案例倉：西遊記章回文字冒險 RPG（3 回：兩界山前 / 三打白骨精 / 火焰山，突出點 = 劇情分支鎖）。
 FastAPI 引擎 + React 四態前端（建局 / 探索 / 結局圖 / 解鎖高亮）+ 部署五件套（web+api 雙容器，家族首例）。

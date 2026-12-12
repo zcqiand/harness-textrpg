@@ -1,6 +1,6 @@
 # harness-textrpg —— 西遊記章回式テキストアドベンチャー
 
-[简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | 日本語
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | 日本語
 
 書籍3の第7ケースリポジトリ：西遊記章回式テキストアドベンチャーRPG（3章回：両界山の手前／三打白骨精／火焔山。ハイライト＝ストーリー分岐ロック）。
 FastAPIエンジン + React 4状態フロントエンド（セッション構築／探索／結末マップ／解放ハイライト）+ デプロイ5点セット（web+api デュアルコンテナ、ファミリー初）。
